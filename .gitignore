@@ -1,0 +1,7 @@
+# Local working scratch
+work/
+
+# Common OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
